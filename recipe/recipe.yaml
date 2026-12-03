@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: atomate2
-  version: "0.1.7"
+  version: "0.1.8"
   python_min: "3.12"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/atomate2-${{ version }}.tar.gz
-  sha256: bb925eeb43b3e3cadc756db564e1e8c2589d014f6960510517a95760d67d8b49
+  sha256: 9b4c784b78c1e04cd87d2d035a37d26931faf581bd747f07c4054a17a95bf1ec
 
 build:
   number: 0
